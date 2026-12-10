@@ -3,7 +3,7 @@
          protocol="2.0">
   <app appid="ojhlihbcbhhgmfcakkeaoolmofjoncpj">
     <updatecheck
-      codebase="https://paultullis-lgtm.github.io/slides-video-blocker/youtube-slides-blocker2.2.crx"
+      codebase="https://paultullis-lgtm.github.io/slides-video-blocker/Youtube-slides-blocker2.2.crx"
       version="2.2" />
   </app>
 </gupdate>
