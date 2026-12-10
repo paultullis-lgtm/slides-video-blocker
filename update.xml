@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gupdate xmlns="http://www.google.com/update2/response"
          protocol="2.0">
-  <app appid="ojhlihbcbhhgmfcakkeaoolmofjoncpj">
+  <app appid="pok7ovecb65jsiacjm76v4hknm">
     <updatecheck
       codebase="https://paultullis-lgtm.github.io/slides-video-blocker/Youtube-slides-blocker2.2.crx"
       version="2.2" />
